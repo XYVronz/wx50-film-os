@@ -1,6 +1,6 @@
 # WX50 RITUAL OS (v8.0)
 
-> **将一台十年前的索尼卡片机 Sony Cyber-shot DSC-WX50 改造成一台纯正的复古胶片相机**  
+> **将一台十年前的索尼卡片机 Sony Cyber-shot DSC-WX50 改造成复古胶片相机**  
 > 灵感源自佳能魔灯生态的 **The Ritual / M-Film**，色彩科学基于 **SpektraLab 81 波长胶片模拟** 与 **多尺度高斯有机银盐颗粒引擎**。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-amber.svg)](LICENSE)
@@ -29,7 +29,7 @@
 
 ---
 
-## 真·有机银盐颗粒效果预览（100% 局部放大）
+## 银盐颗粒效果预览（100% 局部放大）
 
 | 4 档颗粒渐变对比（OFF / LOW / HIGH / HEAVY Delta3200） | 彩色负片（业务 400）& 黑白银盐（Ilford Pan 400）实拍放大 |
 | :---: | :---: |
