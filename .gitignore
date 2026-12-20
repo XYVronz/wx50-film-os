@@ -1,0 +1,24 @@
+# 严禁提交任何厂商受版权保护的固件、镜像、动态库与第三方大目录
+unpacked/
+dump/
+sony_libs/
+Sony-PMCA-RE/
+third_party/
+tools/
+venv/
+*.fdat
+*.img
+*.dump
+*.bin
+!sdcard_kit/MFILM/RITUAL.BIN
+
+# 构建临时产物与本地测试图
+build/
+test_verify/
+*.o
+*.exe
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

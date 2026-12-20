@@ -1,0 +1,9 @@
+{
+  global:
+    Fsys_Open;
+    Fsys_Write;
+    Fsys_WriteAndFlush;
+    Fsys_Close;
+  local:
+    *;
+};
